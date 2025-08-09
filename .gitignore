@@ -1,0 +1,9 @@
+/.DS_Store
+/.idea
+/.venv
+/__pycache__
+/config.py
+/job_scraper.log
+/scraped_jobs_data.json
+/seen_jobs.json
+/seleniumbase_scraper.log
